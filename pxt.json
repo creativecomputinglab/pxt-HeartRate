@@ -9,6 +9,11 @@
     "files": [
         "main.ts"
     ],
-    "testFiles": [],
-    "public": true
+    "testFiles": [
+        "test.ts"
+    ],
+    "public": true,
+    "supportedTargets": [
+        "calliopemini"
+    ]
 }
