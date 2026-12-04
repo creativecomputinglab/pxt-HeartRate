@@ -1,6 +1,6 @@
 {
     "name": "grove-heart-rate",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "description": "Grove Ear-clip Heart Rate Sensor support for Calliope mini",
     "license": "MIT",
     "dependencies": {
