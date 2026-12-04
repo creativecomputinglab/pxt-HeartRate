@@ -13,8 +13,8 @@ namespace groveHeartRate {
     // 2000 ms = 30 bpm: längere Abstände bedeuten Signalverlust
     const maxPulseInterval = 2000
 
-    let activePin: DigitalPin
-    let registeredPins: DigitalPin[] = []
+    let activePin: number
+    let registeredPins: number[] = []
     let intervals: number[] = []
     let lastPulse = 0
     let hasLastPulse = false
@@ -79,10 +79,10 @@ namespace groveHeartRate {
      */
     //% blockId=grove_heart_rate_start
     //% block="Herzfrequenzsensor an Pin $pin starten"
+    //% pin.shadow=digital_pin_shadow
     //% pin.defl=DigitalPin.C16
-    //% pin.fieldEditor="gridpicker" pin.fieldOptions.columns=4
     //% weight=100
-    export function start(pin: DigitalPin): void {
+    export function start(pin: number): void {
         activePin = pin
         resetMeasurement()
 
@@ -90,7 +90,7 @@ namespace groveHeartRate {
             registeredPins.push(pin)
             // PulseValue.Low löst am Ende eines Low-Pulses aus, also an der
             // steigenden Flanke – genau dann, wenn der Sensor einen Schlag meldet.
-            pins.onPulsed(pin, PulseValue.Low, function () {
+            pins.onPulsed(<DigitalPin>pin, PulseValue.Low, function () {
                 if (activePin == pin) handlePulse()
             })
         }
