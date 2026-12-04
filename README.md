@@ -9,7 +9,7 @@ Schließe den Sensor an einen Grove-kompatiblen Adapter für den Calliope mini V
 ## Verwendung
 
 1. Füge dieses Paket zu einem MakeCode-Projekt für den Calliope mini hinzu.
-2. Verwende beim Start den Block **Herzfrequenzsensor an Pin P0 starten** (oder den Pin, an dem die Signalleitung angeschlossen ist).
+2. Verwende beim Start den Block **Herzfrequenzsensor an Pin C16 starten** (Standard; oder den Pin, an dem die Signalleitung angeschlossen ist).
 3. Lies in einer Dauerschleife den Block **Herzfrequenz (bpm)** aus und zeige den Wert zum Beispiel auf dem Display an.
 
 | Block | Funktion |
@@ -30,7 +30,7 @@ Schließe den Sensor an einen Grove-kompatiblen Adapter für den Calliope mini V
 ## Beispiel
 
 ```blocks
-groveHeartRate.start(DigitalPin.P0)
+groveHeartRate.start(DigitalPin.C16)
 groveHeartRate.onBeat(function () {
     basic.setLedColor(0xff0000)
     basic.pause(100)

@@ -75,10 +75,11 @@ namespace groveHeartRate {
     /**
      * Startet die Messung am angegebenen Pin. Einmal beim Start aufrufen.
      * Der Wert ist 0, bis genügend Herzschläge erkannt wurden.
-     * @param pin Pin, an dem die Signalleitung des Sensors angeschlossen ist, eg: DigitalPin.P0
+     * @param pin Pin, an dem die Signalleitung des Sensors angeschlossen ist, eg: DigitalPin.C16
      */
     //% blockId=grove_heart_rate_start
     //% block="Herzfrequenzsensor an Pin $pin starten"
+    //% pin.defl=DigitalPin.C16
     //% pin.fieldEditor="gridpicker" pin.fieldOptions.columns=4
     //% weight=100
     export function start(pin: DigitalPin): void {
